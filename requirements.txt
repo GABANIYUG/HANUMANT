@@ -1,0 +1,10 @@
+speechrecognition
+pyttsx3
+requests
+openai
+gTTS
+pygame
+tavily-python
+pyautogui
+psutil
+python-dotenv

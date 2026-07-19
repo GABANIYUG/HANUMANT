@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Virtual environments
+.venv/
+.venv-1/
+env/
+venv/
+
+# Python cache & build files
+__pycache__/
+*.py[cod]
+*$py.class
+temp.mp3
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# History and runtime files
+history.json
+*.png
